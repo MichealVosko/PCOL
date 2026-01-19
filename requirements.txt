@@ -1,0 +1,7 @@
+PyPDF2
+pypdfium2
+pytesseract
+langchain
+langchain-google-genai
+pydantic
+python-dotenv
